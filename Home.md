@@ -22,11 +22,11 @@ Make sure you download the [latest](https://github.com/recursive-bot/Pwnagotchi/
 I advise to use RPi Imager as your flashing software.
 Now you can click on `Choose OS`, and scroll down and click `Use custom`. Now select your downloaded image file.
 
-![ui](pngs/rpi-imager2.png)
+![ui](https://github.com/recursive-bot/Pwnagotchi/blob/main/pngs/rpi-imager2.png)
 
 After you have selected your image file, you can click `Choose storage`, select the SD card you wish to install the Pwnagotchi software on.
 
-![ui](pngs/rpi-imager3.png)
+![ui](https://github.com/recursive-bot/Pwnagotchi/blob/main/pngs/rpi-imager3.png)
 
 It will now ask if you wish to `EDIT SETTINGS` or otherwise. You should select `NO`. We do not want to use any custom settings, as they have already been correctly set in the image file. If you have set custom settings before, click `NO, CLEAR SETTINGS`.
 
