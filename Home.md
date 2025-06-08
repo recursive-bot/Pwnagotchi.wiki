@@ -73,23 +73,6 @@ To share internet to Pwnagotchi, open the control panel menu as above [[1](https
 
 Press OK and close the remaining menus.
 
-Alternatively,
-
-Download the following [script](https://github.com/jayofelony/pwnagotchi/blob/master/scripts/win_connection_share.ps1). 
-
-_Click `Download raw file`, and accept any security risks_
-
-Now you should open PowerShell as `Administrator`. And run the following commands.
-
-```
-cd ~\Downloads
-Set-ExecutionPolicy -ExecutionPolicy Unrestricted
-.\win_connection_share.ps1 -EnableInternetConnectionSharing
-```
-
-Answer the questions, and when it is done it may require a reboot.
-
-
 #### Configuring the RNDIS/Ethernet
 Click on the System settings>Network>service>Details>TCP/IP. Here you will configure your IP and subnet mask. Under the drop down menu for Configure IPv4, select Manually. For the IP address now you will set it to 10.0.0.1. For the Subnet mask it will be 255.255.255.0 Next we will set the DNS servers, Click on the service>Details>DNS, Add one, enter 8.8.8.8 Add another, enter 1.1.1.1
 
