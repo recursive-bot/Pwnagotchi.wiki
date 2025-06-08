@@ -16,7 +16,7 @@ These can also run 32-bit software, but it is advised to use 64-bit software to 
 Make sure you download the [latest](https://github.com/recursive-bot/Pwnagotchi/releases/download/Pwnagotchi/pwnagotchi-2.9.5.3-64bit.img.zip) 64-bit image file.
 
 ## Flashing your image file
-[![ui](pngs/rpi-imager1.png)
+[![ui](https://github.com/recursive-bot/Pwnagotchi/blob/main/pngs/rpi-imager1.png)
 
 
 I advise to use RPi Imager as your flashing software.
