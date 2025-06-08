@@ -138,7 +138,7 @@ And then enter your password.
 ## Configuring your Pwnagotchi
 Pwnagotchi works on a default configuration, which you can customize to your liking. The default configuration file can be found at `/etc/pwnagotchi/defaults.toml`. 
 As mentioned you can customize your Pwnagotchi with a custom config file. 
-You can do this easily when you have an [SSH connection](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting) made.
+You can do this easily when you have an [SSH connection](https://github.com/recursive-bot/Pwnagotchi/wiki#step-2-connecting) made.
 
 ### New user-friendly wizard
 While you are connected through SSH you can run the wizard:
