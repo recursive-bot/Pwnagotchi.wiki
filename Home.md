@@ -53,11 +53,11 @@ Alternatively,
 
 In your `Device Manager` look for the following connection (COMx) with your RPi connected:
 
-![image](windows_rndis1.png)
+![image](https://github.com/recursive-bot/Pwnagotchi/blob/main/pngs/windows_rndis1.png)
 
 It may also be identified as an unknown USB device or something similar. When you disconnect the RPi the device should also disappear from the list, it is just a double check for the right connection. Now that you have the correct connection, right click it and select `Update driver` and select `Browse computer` and go to folder containing the driver you downloaded in the beginning. It should be recognized as follows:
 
-![image](windows_rndis2.png)
+![image](https://github.com/recursive-bot/Pwnagotchi/blob/main/pngs/windows_rndis2.png)
 
 #### Assigning interface IP and Internet sharing
 
@@ -65,7 +65,7 @@ It may also be identified as an unknown USB device or something similar. When yo
 
 Right click the device with the sub-title 'USB Ethernet/RNDIS Gadget ##' [2] > Properties > Double click 'TCP/IPv4' and configure like below
 
-![image](https://github.com/user-attachments/assets/f87132c4-bc55-4a92-866c-2681f192ba87)
+![image](https://github.com/recursive-bot/Pwnagotchi/blob/main/pngs/357431974-f87132c4-bc55-4a92-866c-2681f192ba87.png)
 
 Press OK and close the remaining menus.
 
