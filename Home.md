@@ -9,7 +9,7 @@ Raspberry Pi (/paɪ/) is a series of small single-board computers (SBCs) develop
 ## How to choose which image to install
 ### Raspberry Pi 0W
 The Raspberry Pi 0W is a single core board, it is a 32-bit device.
-Make sure you download the [latest](https://github.com/jayofelony/pwnagotchi/releases/latest) 32-bit image file.
+Make sure you download the [latest](https://github.com/recursive-bot/Pwnagotchi/releases/download/Pwnagotchi/pwnagotchi-2.9.5.3-32bit.img.zip) 32-bit image file.
 ## Raspberry Pi 02W, 3, 4 and 5
 The Raspberry Pi 02W, 3, 4 and the 5 are multi-core boards, they are all 64-bit devices.
 These can also run 32-bit software, but it is advised to use 64-bit software to make full use of the hardware.
@@ -18,7 +18,6 @@ Make sure you download the [latest](https://github.com/jayofelony/pwnagotchi/rel
 ## Flashing your image file
 [![rpi-imager1.png](rpi-imager1.png)](https://www.raspberrypi.com/software/)
 
-*Click image to download the software*
 
 I advise to use RPi Imager as your flashing software.
 Now you can click on `Choose OS`, and scroll down and click `Use custom`. Now select your downloaded image file.
