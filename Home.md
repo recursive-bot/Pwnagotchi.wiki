@@ -44,7 +44,7 @@ Alternatively if you use a Pi4/5 you can connect it with an ethernet cable to yo
 
 ### Windows
 #### RNDIS driver
-Download and unpack/zip the following [driver](mod-rndis-driver-windows.zip).
+Download RNDIS [driver](https://www.catalog.update.microsoft.com/Search.aspx?q=RNDIS%20ETHERNET%20DRIVER) suitable to your network Adapter.
 
 Look for the 'Setup Information' file right click and press 'Install'
 
